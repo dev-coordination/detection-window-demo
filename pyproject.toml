@@ -1,0 +1,18 @@
+[project]
+name = "detection-window-demo"
+version = "0.1.0"
+dependencies = [
+    "numpy>=1.24",
+]
+
+[tool.retriever.module]
+module = "detection_window_demo"
+min_retriever_version = "0.0.0"
+
+[tool.retriever.module.exports]
+CameraData = "detection_window_demo.types:CameraData"
+DetectionCount = "detection_window_demo.types:DetectionCount"
+WindowMeanCount = "detection_window_demo.types:WindowMeanCount"
+SyntheticCameraSource = "detection_window_demo.flows:SyntheticCameraSource"
+ColorBlobDetector = "detection_window_demo.flows:ColorBlobDetector"
+PrintWindowMean = "detection_window_demo.flows:PrintWindowMean"
